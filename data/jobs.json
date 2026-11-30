@@ -146,55 +146,5 @@
   "tags": [],
   "fit": 4,
   "network": false
- },
- {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/elation-health-senior-or-staff-product-designer",
-  "board": "wwr",
-  "source": "wwr",
-  "title": "Senior OR Staff Product Designer",
-  "company": "Elation Health",
-  "url": "https://weworkremotely.com/remote-jobs/elation-health-senior-or-staff-product-designer",
-  "region": "REMOTE",
-  "location": "Anywhere in the World",
-  "posted": "2026-11-23T06:01:56+00:00",
-  "salary": null,
-  "first_seen": "2026-11-23T14:28:41.082841+00:00",
-  "tags": [
-   "AI"
-  ],
-  "fit": 4,
-  "network": false
- },
- {
-  "id": "linkedin:4423947992",
-  "board": "linkedin",
-  "source": "linkedin",
-  "title": "Product Designer (Platform)",
-  "company": "Revolut",
-  "url": "https://ae.linkedin.com/jobs/view/product-designer-platform-at-revolut-4423947992",
-  "region": "AE",
-  "location": "United Arab Emirates",
-  "posted": "2026-11-23T00:00:00+00:00",
-  "salary": null,
-  "first_seen": "2026-10-11T16:37:47.504052+00:00",
-  "tags": [],
-  "fit": 5,
-  "network": true
- },
- {
-  "id": "linkedin:4492618122",
-  "board": "linkedin",
-  "source": "linkedin",
-  "title": "UI/UX Designer",
-  "company": "700apps",
-  "url": "https://sa.linkedin.com/jobs/view/ui-ux-designer-at-700apps-4492618122",
-  "region": "SA",
-  "location": "Riyadh, Riyadh, Saudi Arabia",
-  "posted": "2026-11-23T00:00:00+00:00",
-  "salary": null,
-  "first_seen": "2026-11-24T01:52:19.751356+00:00",
-  "tags": [],
-  "fit": 2,
-  "network": false
  }
 ]
