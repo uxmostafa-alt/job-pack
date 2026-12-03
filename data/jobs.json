@@ -1,5 +1,25 @@
 [
  {
+  "id": "wwr:https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
+  "board": "wwr",
+  "source": "wwr",
+  "title": "Sr. Product Designer - Measurement, Data, & AI",
+  "company": "Pinterest",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
+  "region": "REMOTE",
+  "location": "Anywhere in the World",
+  "posted": "2026-12-02T18:32:58+00:00",
+  "salary": null,
+  "first_seen": "2026-12-03T03:42:11.277288+00:00",
+  "tags": [
+   "AI",
+   "Design system",
+   "Gov/Enterprise"
+  ],
+  "fit": 8,
+  "network": false
+ },
+ {
   "id": "himalayas:https://himalayas.app/companies/consensys-io/jobs/product-designer-money",
   "board": "himalayas",
   "source": "himalayas",
@@ -16,24 +36,6 @@
    "Fintech"
   ],
   "fit": 5,
-  "network": false
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/mercor/jobs/product-designer",
-  "board": "himalayas",
-  "source": "himalayas",
-  "title": "Product Designer",
-  "company": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/product-designer?utm_source=api",
-  "region": "AE",
-  "location": "Albania / Algeria / Angola / Antigua and Barbuda / Argentina / Australia / Austria / Bahrain / Bangladesh / Belgium / Benin / Bolivia / Bosnia and Herzegovina / Botswana / Brazil / Brunei Darussalam / Bulgaria / Canada / Chile / Colombia / Costa Rica / Croatia / Cyprus / Czechia / Côte d'Ivoire / Denmark / Dominican Republic / Ecuador / Egypt / El Salvador / Estonia / Finland / France / Gabon / Gambia / Germany / Ghana / Greece / Guatemala / Guyana / Hungary / Iceland / India / Indonesia / Ireland / Israel / Italy / Jamaica / Japan / Jordan / Kuwait / Lao People's Democratic Republic / Latvia / Lithuania / Luxembourg / Madagascar / Malaysia / Malta / Mauritius / Mexico / Monaco / Mongolia / Morocco / Mozambique / Namibia / Nepal / Netherlands / New Zealand / Nigeria / North Macedonia / Norway / Oman / Panama / Paraguay / Peru / Philippines / Poland / Portugal / Qatar / Romania / Rwanda / Saint Lucia / San Marino / Saudi Arabia / Senegal / Serbia / Singapore / Slovakia / Slovenia / South Africa / South Korea / Spain / Sri Lanka / Sweden / Switzerland / Taiwan / Tanzania / Thailand / Trinidad and Tobago / Tunisia / Turkey / United Arab Emirates / United Kingdom / United States / Uruguay / Uzbekistan / Vietnam",
-  "posted": "2026-12-01T19:49:23+00:00",
-  "salary": "USD 50–125/yr",
-  "first_seen": "2026-12-02T02:06:17.434019+00:00",
-  "tags": [
-   "AI"
-  ],
-  "fit": 4,
   "network": false
  },
  {
