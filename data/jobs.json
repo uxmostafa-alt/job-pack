@@ -1,5 +1,43 @@
 [
  {
+  "id": "greenhouse:5041201101",
+  "board": "greenhouse:bybit",
+  "source": "greenhouse",
+  "title": "Principal Product Designer Specialist",
+  "company": "Bybit",
+  "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5041201101",
+  "region": "AE",
+  "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia Abu Dhabi",
+  "posted": "2026-12-06T07:10:01-05:00",
+  "salary": null,
+  "first_seen": "2026-12-06T13:18:04.830116+00:00",
+  "tags": [
+   "AI",
+   "Fintech"
+  ],
+  "fit": 9,
+  "network": true
+ },
+ {
+  "id": "wwr:https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1",
+  "board": "wwr",
+  "source": "wwr",
+  "title": "Product Designer, Docs & Learning",
+  "company": "Tailscale",
+  "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+  "region": "REMOTE",
+  "location": "Anywhere in the World",
+  "posted": "2026-12-06T06:02:14+00:00",
+  "salary": null,
+  "first_seen": "2026-12-06T13:18:04.830116+00:00",
+  "tags": [
+   "AI",
+   "Gov/Enterprise"
+  ],
+  "fit": 3,
+  "network": false
+ },
+ {
   "id": "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
   "board": "wwr",
   "source": "wwr",
