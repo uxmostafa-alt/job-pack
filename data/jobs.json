@@ -1,5 +1,64 @@
 [
  {
+  "id": "jobicy:159604",
+  "board": "jobicy",
+  "source": "jobicy",
+  "title": "UX Designer - Infrastructure",
+  "company": "Canonical",
+  "url": "https://jobicy.com/jobs/159604-ux-designer-infrastructure",
+  "region": "REMOTE",
+  "location": "EMEA",
+  "posted": "2026-12-08T03:07:04+00:00",
+  "salary": null,
+  "first_seen": "2026-11-07T20:50:36.980134+00:00",
+  "tags": [
+   "AI",
+   "Design system",
+   "Gov/Enterprise"
+  ],
+  "fit": 4,
+  "network": false
+ },
+ {
+  "id": "jobicy:159602",
+  "board": "jobicy",
+  "source": "jobicy",
+  "title": "UX Designer - Design systems",
+  "company": "Canonical",
+  "url": "https://jobicy.com/jobs/159602-ux-designer-design-systems",
+  "region": "REMOTE",
+  "location": "EMEA",
+  "posted": "2026-12-08T03:06:33+00:00",
+  "salary": null,
+  "first_seen": "2026-11-07T20:50:36.980134+00:00",
+  "tags": [
+   "AI",
+   "Design system",
+   "Gov/Enterprise"
+  ],
+  "fit": 4,
+  "network": false
+ },
+ {
+  "id": "jobicy:154773",
+  "board": "jobicy",
+  "source": "jobicy",
+  "title": "Senior Product Designer, Design Systems",
+  "company": "DuckDuckGo",
+  "url": "https://jobicy.com/jobs/154773-senior-product-designer-design-systems",
+  "region": "REMOTE",
+  "location": "Anywhere",
+  "posted": "2026-12-08T03:03:43+00:00",
+  "salary": null,
+  "first_seen": "2026-12-08T15:52:31.801861+00:00",
+  "tags": [
+   "AI",
+   "Design system"
+  ],
+  "fit": 5,
+  "network": false
+ },
+ {
   "id": "wwr:https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth",
   "board": "wwr",
   "source": "wwr",
@@ -111,44 +170,6 @@
    "AI"
   ],
   "fit": 2,
-  "network": false
- },
- {
-  "id": "jobicy:165194",
-  "board": "jobicy",
-  "source": "jobicy",
-  "title": "Product Designer, Money",
-  "company": "Consensys",
-  "url": "https://jobicy.com/jobs/165194-product-designer-money",
-  "region": "REMOTE",
-  "location": "EMEA,  LATAM,  Canada,  USA",
-  "posted": "2026-12-01T09:48:42+00:00",
-  "salary": null,
-  "first_seen": "2026-12-02T02:06:17.434019+00:00",
-  "tags": [
-   "AI",
-   "Fintech"
-  ],
-  "fit": 3,
-  "network": false
- },
- {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
-  "board": "wwr",
-  "source": "wwr",
-  "title": "Product Designer, Money",
-  "company": "MetaMask",
-  "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-  "region": "REMOTE",
-  "location": "Anywhere in the World",
-  "posted": "2026-12-01T06:03:41+00:00",
-  "salary": null,
-  "first_seen": "2026-12-01T06:04:52.193699+00:00",
-  "tags": [
-   "AI",
-   "Fintech"
-  ],
-  "fit": 3,
   "network": false
  }
 ]
