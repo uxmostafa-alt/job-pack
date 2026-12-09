@@ -153,23 +153,5 @@
   ],
   "fit": 8,
   "network": false
- },
- {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
-  "board": "wwr",
-  "source": "wwr",
-  "title": "Product Designer",
-  "company": "Dropbox",
-  "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-  "region": "REMOTE",
-  "location": "Anywhere in the World",
-  "posted": "2026-12-01T18:32:29+00:00",
-  "salary": null,
-  "first_seen": "2026-12-02T02:06:17.434019+00:00",
-  "tags": [
-   "AI"
-  ],
-  "fit": 2,
-  "network": false
  }
 ]
