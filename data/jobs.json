@@ -1,5 +1,26 @@
 [
  {
+  "id": "himalayas:https://himalayas.app/companies/tensorpass/jobs/product-designer",
+  "board": "himalayas",
+  "source": "himalayas",
+  "title": "Product Designer",
+  "company": "TensorPass",
+  "url": "https://himalayas.app/companies/tensorpass/jobs/product-designer?utm_source=api",
+  "region": "REMOTE",
+  "location": "Worldwide",
+  "posted": "2026-12-09T23:11:28+00:00",
+  "salary": null,
+  "first_seen": "2026-12-10T07:33:09.481234+00:00",
+  "tags": [
+   "Arabic/RTL",
+   "AI",
+   "Design system",
+   "Fintech"
+  ],
+  "fit": 5,
+  "network": false
+ },
+ {
   "id": "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing",
   "board": "wwr",
   "source": "wwr",
@@ -17,26 +38,6 @@
    "Fintech"
   ],
   "fit": 6,
-  "network": false
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/elastic/jobs/senior-product-designer-8318347026",
-  "board": "himalayas",
-  "source": "himalayas",
-  "title": "Senior Product Designer",
-  "company": "Elastic",
-  "url": "https://himalayas.app/companies/elastic/jobs/senior-product-designer-8318347026?utm_source=api",
-  "region": "AE",
-  "location": "Afghanistan / Albania / Algeria / Andorra / Angola / Antarctica / Armenia / Austria / Azerbaijan / Bahrain / Belarus / Belgium / Benin / Bosnia and Herzegovina / Botswana / Bouvet Island / Bulgaria / Burkina Faso / Burundi / Cabo Verde / Cameroon / Central African Republic / Chad / Comoros / Congo / Congo, The Democratic Republic of the / Cook Islands / Croatia / Curaçao / Cyprus / Czechia / Côte d'Ivoire / Denmark / Djibouti / Egypt / Equatorial Guinea / Eritrea / Estonia / Eswatini / Ethiopia / Faroe Islands / Finland / France / French Guiana / French Southern Territories / Gabon / Gambia / Georgia / Germany / Ghana / Gibraltar / Greece / Greenland / Guadeloupe / Guernsey / Guinea / Guinea-Bissau / Heard Island and McDonald Islands / Holy See (Vatican City State) / Hungary / Iceland / Iran / Iraq / Ireland / Isle of Man / Israel / Italy / Jersey / Jordan / Kazakhstan / Kenya / Kosovo / Kuwait / Kyrgyzstan / Latvia / Lebanon / Lesotho / Liberia / Libya / Liechtenstein / Lithuania / Luxembourg / Madagascar / Malawi / Mali / Malta / Martinique / Mauritania / Mauritius / Mayotte / Moldova / Monaco / Montenegro / Morocco / Mozambique / Namibia / Netherlands / Niger / Nigeria / North Macedonia / Norway / Oman / Palestine, State of / Poland / Portugal / Qatar / Romania / Rwanda / Réunion / Saint Barthélemy / Saint Helena, Ascension and Tristan da Cunha / Saint Martin (French part) / Saint Pierre and Miquelon / San Marino / Sao Tome and Principe / Saudi Arabia / Senegal / Serbia / Seychelles / Sierra Leone / Sint Maarten (Dutch part) / Slovakia / Slovenia / Somalia / South Africa / South Sudan / Spain / Sudan / Svalbard and Jan Mayen / Sweden / Switzerland / Syrian Arab Republic / Tajikistan / Tanzania / Togo / Tunisia / Turkey / Turkmenistan / Uganda / Ukraine / United Arab Emirates / United Kingdom / Uzbekistan / Western Sahara / Yemen / Zambia / Zimbabwe / Åland Islands",
-  "posted": "2026-12-09T00:44:00+00:00",
-  "salary": null,
-  "first_seen": "2026-12-09T17:50:15.950687+00:00",
-  "tags": [
-   "AI",
-   "Design system",
-   "Gov/Enterprise"
-  ],
-  "fit": 8,
   "network": false
  },
  {
@@ -172,26 +173,6 @@
    "Fintech"
   ],
   "fit": 4,
-  "network": false
- },
- {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
-  "board": "wwr",
-  "source": "wwr",
-  "title": "Sr. Product Designer - Measurement, Data, & AI",
-  "company": "Pinterest",
-  "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-  "region": "REMOTE",
-  "location": "Anywhere in the World",
-  "posted": "2026-12-02T18:32:58+00:00",
-  "salary": null,
-  "first_seen": "2026-12-03T03:42:11.277288+00:00",
-  "tags": [
-   "AI",
-   "Design system",
-   "Gov/Enterprise"
-  ],
-  "fit": 8,
   "network": false
  }
 ]
