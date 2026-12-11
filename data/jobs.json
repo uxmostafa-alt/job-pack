@@ -1,5 +1,23 @@
 [
  {
+  "id": "workable:eba9a4b3-ae45-4f3b-a12c-bfc562bd9b6a",
+  "board": "workable-search",
+  "source": "workable",
+  "title": "Senior Product Designer",
+  "company": "RemoFirst",
+  "url": "https://jobs.workable.com/view/v6QwkszjAr8LEfajJsiDzU/remote-senior-product-designer-in-united-arab-emirates-at-remofirst",
+  "region": "AE",
+  "location": "United Arab Emirates",
+  "posted": "2026-12-10T09:04:09.224000+00:00",
+  "salary": null,
+  "first_seen": "2026-12-11T00:36:59.090467+00:00",
+  "tags": [
+   "AI"
+  ],
+  "fit": 6,
+  "network": false
+ },
+ {
   "id": "himalayas:https://himalayas.app/companies/tensorpass/jobs/product-designer",
   "board": "himalayas",
   "source": "himalayas",
