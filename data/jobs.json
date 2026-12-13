@@ -156,25 +156,6 @@
   "network": false
  },
  {
-  "id": "jobicy:154773",
-  "board": "jobicy",
-  "source": "jobicy",
-  "title": "Senior Product Designer, Design Systems",
-  "company": "DuckDuckGo",
-  "url": "https://jobicy.com/jobs/154773-senior-product-designer-design-systems",
-  "region": "REMOTE",
-  "location": "Anywhere",
-  "posted": "2026-12-08T03:03:43+00:00",
-  "salary": null,
-  "first_seen": "2026-12-08T15:52:31.801861+00:00",
-  "tags": [
-   "AI",
-   "Design system"
-  ],
-  "fit": 5,
-  "network": false
- },
- {
   "id": "wwr:https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth",
   "board": "wwr",
   "source": "wwr",
@@ -212,24 +193,5 @@
   ],
   "fit": 9,
   "network": true
- },
- {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1",
-  "board": "wwr",
-  "source": "wwr",
-  "title": "Product Designer, Docs & Learning",
-  "company": "Tailscale",
-  "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-  "region": "REMOTE",
-  "location": "Anywhere in the World",
-  "posted": "2026-12-06T06:02:14+00:00",
-  "salary": null,
-  "first_seen": "2026-12-06T13:18:04.830116+00:00",
-  "tags": [
-   "AI",
-   "Gov/Enterprise"
-  ],
-  "fit": 3,
-  "network": false
  }
 ]
