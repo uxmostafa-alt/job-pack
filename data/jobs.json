@@ -20,26 +20,6 @@
   "network": false
  },
  {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth",
-  "board": "wwr",
-  "source": "wwr",
-  "title": "Product Designer, Growth",
-  "company": "Anthropic",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-  "region": "REMOTE",
-  "location": "Anywhere in the World",
-  "posted": "2026-12-12T18:33:01+00:00",
-  "salary": null,
-  "first_seen": "2026-12-12T19:29:56.228285+00:00",
-  "tags": [
-   "AI",
-   "Gov/Enterprise",
-   "Fintech"
-  ],
-  "fit": 4,
-  "network": false
- },
- {
   "id": "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking",
   "board": "wwr",
   "source": "wwr",
@@ -113,6 +93,27 @@
    "AI"
   ],
   "fit": 6,
+  "network": false
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/tensorpass/jobs/product-designer",
+  "board": "himalayas",
+  "source": "himalayas",
+  "title": "Product Designer",
+  "company": "TensorPass",
+  "url": "https://himalayas.app/companies/tensorpass/jobs/product-designer?utm_source=api",
+  "region": "REMOTE",
+  "location": "Worldwide",
+  "posted": "2026-12-09T23:11:28+00:00",
+  "salary": null,
+  "first_seen": "2026-12-10T07:33:09.481234+00:00",
+  "tags": [
+   "Arabic/RTL",
+   "AI",
+   "Design system",
+   "Fintech"
+  ],
+  "fit": 5,
   "network": false
  },
  {
