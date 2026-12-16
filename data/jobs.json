@@ -1,5 +1,27 @@
 [
  {
+  "id": "workable:305e6090-0982-44f1-9980-903849995e75",
+  "board": "workable-search",
+  "source": "workable",
+  "title": "UI/UX Designer",
+  "company": "CodeNinja",
+  "url": "https://jobs.workable.com/view/6YqoNneeDZbCM11FR9geHx/ui%2Fux-designer-in-riyadh-at-codeninja",
+  "region": "SA",
+  "location": "Riyadh, Saudi Arabia",
+  "posted": "2026-12-16T12:48:58.831000+00:00",
+  "salary": null,
+  "first_seen": "2026-12-16T15:18:24.357157+00:00",
+  "tags": [
+   "Arabic/RTL",
+   "AI",
+   "Design system",
+   "Gov/Enterprise",
+   "Fintech"
+  ],
+  "fit": 7,
+  "network": false
+ },
+ {
   "id": "workable:86ec5e14-e681-4f08-868d-9df369bb3d30",
   "board": "workable-search",
   "source": "workable",
@@ -191,26 +213,6 @@
    "Fintech"
   ],
   "fit": 5,
-  "network": false
- },
- {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing",
-  "board": "wwr",
-  "source": "wwr",
-  "title": "Senior Product Designer - Invoicing",
-  "company": "Mercury",
-  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-  "region": "REMOTE",
-  "location": "Anywhere in the World",
-  "posted": "2026-12-09T06:02:01+00:00",
-  "salary": null,
-  "first_seen": "2026-12-09T17:50:15.950687+00:00",
-  "tags": [
-   "AI",
-   "Gov/Enterprise",
-   "Fintech"
-  ],
-  "fit": 6,
   "network": false
  }
 ]
