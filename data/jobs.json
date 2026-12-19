@@ -149,24 +149,5 @@
   ],
   "fit": 4,
   "network": false
- },
- {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking",
-  "board": "wwr",
-  "source": "wwr",
-  "title": "Senior Product Designer - Personal Banking",
-  "company": "Mercury",
-  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-  "region": "REMOTE",
-  "location": "Anywhere in the World",
-  "posted": "2026-12-12T18:32:55+00:00",
-  "salary": null,
-  "first_seen": "2026-12-12T19:29:56.228285+00:00",
-  "tags": [
-   "AI",
-   "Fintech"
-  ],
-  "fit": 5,
-  "network": false
  }
 ]
