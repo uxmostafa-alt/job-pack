@@ -168,23 +168,5 @@
   ],
   "fit": 5,
   "network": false
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/soupah/jobs/ui-ux-designer-wealth-dashboard",
-  "board": "himalayas",
-  "source": "himalayas",
-  "title": "UI/UX Designer, wealth dashboard",
-  "company": "Soupah",
-  "url": "https://himalayas.app/companies/soupah/jobs/ui-ux-designer-wealth-dashboard?utm_source=api",
-  "region": "REMOTE",
-  "location": "Worldwide",
-  "posted": "2026-12-12T12:26:51+00:00",
-  "salary": "GBP 1K–2K/yr",
-  "first_seen": "2026-12-12T19:29:56.228285+00:00",
-  "tags": [
-   "AI"
-  ],
-  "fit": 2,
-  "network": false
  }
 ]
