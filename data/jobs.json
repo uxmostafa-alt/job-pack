@@ -129,25 +129,5 @@
   ],
   "fit": 7,
   "network": false
- },
- {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal",
-  "board": "wwr",
-  "source": "wwr",
-  "title": "Product Designer, Terminal",
-  "company": "Stripe",
-  "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-  "region": "REMOTE",
-  "location": "Anywhere in the World",
-  "posted": "2026-12-13T18:33:13+00:00",
-  "salary": null,
-  "first_seen": "2026-12-13T23:45:23.490433+00:00",
-  "tags": [
-   "AI",
-   "Design system",
-   "Fintech"
-  ],
-  "fit": 4,
-  "network": false
  }
 ]
