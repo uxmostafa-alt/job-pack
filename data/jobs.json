@@ -1,5 +1,43 @@
 [
  {
+  "id": "ashby:5fba74d3-460a-49e5-86cf-d566599bc631",
+  "board": "ashby:supabase",
+  "source": "ashby",
+  "title": "Senior Product Designer",
+  "company": "supabase",
+  "url": "https://jobs.ashbyhq.com/supabase/5fba74d3-460a-49e5-86cf-d566599bc631",
+  "region": "REMOTE",
+  "location": "Remote, Global",
+  "posted": "2026-12-21T17:28:47.079000+00:00",
+  "salary": null,
+  "first_seen": "2026-12-21T21:00:20.481925+00:00",
+  "tags": [
+   "AI",
+   "Design system"
+  ],
+  "fit": 5,
+  "network": false
+ },
+ {
+  "id": "greenhouse:5027483101",
+  "board": "greenhouse:tamara",
+  "source": "greenhouse",
+  "title": "Associate Product Designer - Builders Program",
+  "company": "Tamara",
+  "url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5027483101",
+  "region": "SA",
+  "location": "Riyadh, Saudi Arabia Saudi Arabia",
+  "posted": "2026-12-21T08:00:23-05:00",
+  "salary": null,
+  "first_seen": "2026-12-21T21:00:20.481925+00:00",
+  "tags": [
+   "Design system",
+   "Fintech"
+  ],
+  "fit": 6,
+  "network": true
+ },
+ {
   "id": "smartrecruiters:744000167853789",
   "board": "smartrecruiters:DeliveryHero",
   "source": "smartrecruiters",
