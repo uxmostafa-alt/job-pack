@@ -1,5 +1,45 @@
 [
  {
+  "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events",
+  "board": "wwr",
+  "source": "wwr",
+  "title": "Staff Product Designer, AI Automations and Events",
+  "company": "GitLab",
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+  "region": "REMOTE",
+  "location": "EMEA Only",
+  "posted": "2026-12-23T10:20:21+00:00",
+  "salary": null,
+  "first_seen": "2026-12-23T11:23:21.562663+00:00",
+  "tags": [
+   "AI",
+   "Design system",
+   "Gov/Enterprise"
+  ],
+  "fit": 8,
+  "network": false
+ },
+ {
+  "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models",
+  "board": "wwr",
+  "source": "wwr",
+  "title": "Staff Product Designer, AI Models",
+  "company": "GitLab",
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+  "region": "REMOTE",
+  "location": "EMEA Only",
+  "posted": "2026-12-23T10:00:23+00:00",
+  "salary": null,
+  "first_seen": "2026-12-23T11:23:21.562663+00:00",
+  "tags": [
+   "AI",
+   "Design system",
+   "Gov/Enterprise"
+  ],
+  "fit": 8,
+  "network": false
+ },
+ {
   "id": "ashby:5fba74d3-460a-49e5-86cf-d566599bc631",
   "board": "ashby:supabase",
   "source": "ashby",
@@ -86,62 +126,6 @@
    "AI",
    "Design system",
    "Gov/Enterprise",
-   "Fintech"
-  ],
-  "fit": 7,
-  "network": false
- },
- {
-  "id": "workable:86ec5e14-e681-4f08-868d-9df369bb3d30",
-  "board": "workable-search",
-  "source": "workable",
-  "title": "Product Designer (Banking & Fintech)- 6 Months - RTG",
-  "company": "Robusta Technology Group",
-  "url": "https://jobs.workable.com/view/hEkhByv1ZKKeLqF4Xz74VA/product-designer-(banking-%26-fintech)--6-months---rtg-in-dubai-at-robusta-technology-group",
-  "region": "AE",
-  "location": "Dubai, United Arab Emirates",
-  "posted": "2026-12-15T22:56:24.044000+00:00",
-  "salary": null,
-  "first_seen": "2026-12-16T00:14:19.794555+00:00",
-  "tags": [
-   "Design system",
-   "Fintech"
-  ],
-  "fit": 5,
-  "network": false
- },
- {
-  "id": "workable:b48362f2-8cb2-4d8c-b60c-5e596c0a1344",
-  "board": "workable-search",
-  "source": "workable",
-  "title": "UX Designer - Wealth Management (Banking & Fintech)- 3 Months (Extendable) - RTG",
-  "company": "Robusta Technology Group",
-  "url": "https://jobs.workable.com/view/ohRor4ZB9erD26P2PhvMpj/ux-designer---wealth-management-(banking-%26-fintech)--3-months-(extendable)---rtg-in-dubai-at-robusta-technology-group",
-  "region": "AE",
-  "location": "Dubai, United Arab Emirates",
-  "posted": "2026-12-15T22:46:05.837000+00:00",
-  "salary": null,
-  "first_seen": "2026-12-16T00:14:19.794555+00:00",
-  "tags": [
-   "Fintech"
-  ],
-  "fit": 4,
-  "network": false
- },
- {
-  "id": "workable:6a1dddfa-1b9f-47d8-a180-55fb781dbc68",
-  "board": "workable-search",
-  "source": "workable",
-  "title": "UX/UI Design Lead - Wealth Management (Banking & Fintech)- 3 Months (Extendable)",
-  "company": "Robusta Technology Group",
-  "url": "https://jobs.workable.com/view/e71YDx8HxAy1SutUa14QiW/ux%2Fui-design-lead---wealth-management-(banking-%26-fintech)--3-months-(extendable)-in-dubai-at-robusta-technology-group",
-  "region": "AE",
-  "location": "Dubai, United Arab Emirates",
-  "posted": "2026-12-15T22:26:45.429000+00:00",
-  "salary": null,
-  "first_seen": "2026-12-16T00:14:19.794555+00:00",
-  "tags": [
-   "Design system",
    "Fintech"
   ],
   "fit": 7,
