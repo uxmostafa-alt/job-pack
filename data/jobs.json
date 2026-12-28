@@ -190,21 +190,5 @@
   ],
   "fit": 6,
   "network": true
- },
- {
-  "id": "linkedin:4502886462",
-  "board": "linkedin",
-  "source": "linkedin",
-  "title": "UI/UX Designer",
-  "company": "GTECH Information Technology",
-  "url": "https://ae.linkedin.com/jobs/view/ui-ux-designer-at-gtech-information-technology-4502886462",
-  "region": "AE",
-  "location": "Dubai, Dubai, United Arab Emirates",
-  "posted": "2026-12-21T00:00:00+00:00",
-  "salary": null,
-  "first_seen": "2026-12-25T11:27:49.780599+00:00",
-  "tags": [],
-  "fit": 5,
-  "network": true
  }
 ]
