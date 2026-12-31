@@ -1,1 +1,68 @@
-[]
+[
+ {
+  "id": "linkedin:4496762036",
+  "board": "linkedin",
+  "source": "linkedin",
+  "title": "Senior Product Designer",
+  "company": "CENORION",
+  "url": "https://ae.linkedin.com/jobs/view/senior-product-designer-at-cenorion-4496762036",
+  "region": "AE",
+  "location": "Dubai, Dubai, United Arab Emirates",
+  "posted": "2026-12-29T00:00:00+00:00",
+  "salary": null,
+  "first_seen": "2026-12-31T20:10:29.648871+00:00",
+  "tags": [],
+  "fit": 5,
+  "network": false
+ },
+ {
+  "id": "linkedin:4505051937",
+  "board": "linkedin",
+  "source": "linkedin",
+  "title": "AI UI/UX Designer",
+  "company": "Aventus",
+  "url": "https://ae.linkedin.com/jobs/view/ai-ui-ux-designer-at-aventus-4505051937",
+  "region": "AE",
+  "location": "Ras al-Khaimah, United Arab Emirates",
+  "posted": "2026-12-29T00:00:00+00:00",
+  "salary": null,
+  "first_seen": "2026-12-31T20:10:29.648871+00:00",
+  "tags": [
+   "AI"
+  ],
+  "fit": 6,
+  "network": false
+ },
+ {
+  "id": "linkedin:4484649591",
+  "board": "linkedin",
+  "source": "linkedin",
+  "title": "Product Designer",
+  "company": "Analog",
+  "url": "https://ae.linkedin.com/jobs/view/product-designer-at-analog-4484649591",
+  "region": "AE",
+  "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+  "posted": "2026-12-28T00:00:00+00:00",
+  "salary": null,
+  "first_seen": "2026-12-31T20:10:29.648871+00:00",
+  "tags": [],
+  "fit": 3,
+  "network": false
+ },
+ {
+  "id": "linkedin:4504716325",
+  "board": "linkedin",
+  "source": "linkedin",
+  "title": "Senior UX Service Designer - Guest 360",
+  "company": "Etihad",
+  "url": "https://ae.linkedin.com/jobs/view/senior-ux-service-designer-guest-360-at-etihad-4504716325",
+  "region": "AE",
+  "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+  "posted": "2026-12-26T00:00:00+00:00",
+  "salary": null,
+  "first_seen": "2026-12-31T20:10:29.648871+00:00",
+  "tags": [],
+  "fit": 7,
+  "network": true
+ }
+]
