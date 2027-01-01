@@ -1,5 +1,24 @@
 [
  {
+  "id": "jobicy:174157",
+  "board": "jobicy",
+  "source": "jobicy",
+  "title": "Product Designer, Money",
+  "company": "Consensys",
+  "url": "https://jobicy.com/jobs/174157-product-designer-money-2",
+  "region": "REMOTE",
+  "location": "EMEA,  LATAM,  Canada,  USA",
+  "posted": "2027-01-01T07:37:24+00:00",
+  "salary": null,
+  "first_seen": "2027-01-01T12:39:48.279997+00:00",
+  "tags": [
+   "AI",
+   "Fintech"
+  ],
+  "fit": 3,
+  "network": false
+ },
+ {
   "id": "linkedin:4496762036",
   "board": "linkedin",
   "source": "linkedin",
