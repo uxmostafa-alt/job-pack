@@ -1,5 +1,24 @@
 [
  {
+  "id": "jobicy:174448",
+  "board": "jobicy",
+  "source": "jobicy",
+  "title": "Product Design Lead",
+  "company": "Carrot",
+  "url": "https://jobicy.com/jobs/174448-product-design-lead-2",
+  "region": "REMOTE",
+  "location": "Anywhere",
+  "posted": "2027-01-02T00:07:50+00:00",
+  "salary": null,
+  "first_seen": "2027-01-02T11:21:20.319424+00:00",
+  "tags": [
+   "AI",
+   "Design system"
+  ],
+  "fit": 5,
+  "network": false
+ },
+ {
   "id": "jobicy:174157",
   "board": "jobicy",
   "source": "jobicy",
@@ -67,21 +86,5 @@
   "tags": [],
   "fit": 3,
   "network": false
- },
- {
-  "id": "linkedin:4504716325",
-  "board": "linkedin",
-  "source": "linkedin",
-  "title": "Senior UX Service Designer - Guest 360",
-  "company": "Etihad",
-  "url": "https://ae.linkedin.com/jobs/view/senior-ux-service-designer-guest-360-at-etihad-4504716325",
-  "region": "AE",
-  "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-  "posted": "2026-12-26T00:00:00+00:00",
-  "salary": null,
-  "first_seen": "2026-12-31T20:10:29.648871+00:00",
-  "tags": [],
-  "fit": 7,
-  "network": true
  }
 ]
